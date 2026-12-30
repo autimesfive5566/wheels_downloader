@@ -1,3 +1,1 @@
-tomli
-pyyaml
-python-louvain
+anomalib
